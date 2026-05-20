@@ -1,0 +1,6 @@
+Booking ID: 1
+Movie: 2
+Seats: 4
+Booking ID: 2
+Movie: 3
+Seats: 7
